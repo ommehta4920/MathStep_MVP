@@ -1,0 +1,4 @@
+enum SolveMode {
+  quick,
+  predict,
+}
